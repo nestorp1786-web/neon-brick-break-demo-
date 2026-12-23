@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Brick Breaker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cabinet">
+      <header class="hud">
+        <div class="brand">
+          <span class="dot"></span>
+          <h1>NEON BREAKER</h1>
+        </div>
+        <div class="metrics">
+          <div><span>SCORE</span><strong id="score">0</strong></div>
+          <div><span>BEST</span><strong id="best">0</strong></div>
+          <div><span>COMBO</span><strong id="combo">x1</strong></div>
+          <div><span>LIVES</span><strong id="lives">3</strong></div>
+        </div>
+        <div class="actions">
+          <button id="sound-btn" type="button" class="chip">SFX: ON</button>
+          <button id="start-btn" type="button" class="chip primary">PLAY</button>
+        </div>
+      </header>
+
+      <div class="stage">
+        <canvas id="game" width="760" height="460"></canvas>
+        <div id="overlay" class="overlay">
+          <h2 id="overlay-title">INSERT COIN</h2>
+          <p id="overlay-sub">Move with mouse, touch, or ← → keys. Press Space or PLAY.</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

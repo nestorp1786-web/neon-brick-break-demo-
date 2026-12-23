@@ -1,0 +1,159 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap");
+
+:root {
+  --bg: #05050a;
+  --panel: #0c0d18;
+  --cyan: #00f5d4;
+  --pink: #ff2a85;
+  --violet: #9b5de5;
+  --text: #eef6ff;
+  --dim: #7b88a8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  font-family: "Space Mono", ui-monospace, monospace;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 20% 15%, rgba(255, 42, 133, 0.16), transparent 40%),
+    radial-gradient(circle at 80% 85%, rgba(0, 245, 212, 0.14), transparent 45%),
+    var(--bg);
+}
+
+.cabinet {
+  width: 100%;
+  max-width: 800px;
+  background: var(--panel);
+  border: 1px solid rgba(0, 245, 212, 0.35);
+  box-shadow: 0 0 40px rgba(0, 245, 212, 0.12), inset 0 0 24px rgba(155, 93, 229, 0.12);
+  padding: 1rem;
+}
+
+.hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid rgba(255, 42, 133, 0.35);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 1rem;
+  letter-spacing: 0.14em;
+  color: var(--cyan);
+  text-shadow: 0 0 12px rgba(0, 245, 212, 0.7);
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: var(--pink);
+  box-shadow: 0 0 10px var(--pink);
+}
+
+.metrics {
+  display: flex;
+  gap: 1rem;
+}
+
+.metrics div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.metrics span {
+  font-size: 0.65rem;
+  color: var(--dim);
+  letter-spacing: 0.08em;
+}
+
+.metrics strong {
+  font-size: 0.95rem;
+}
+
+.actions {
+  display: flex;
+  gap: 0.45rem;
+}
+
+.chip {
+  font-family: inherit;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  padding: 0.45rem 0.75rem;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  cursor: pointer;
+}
+
+.chip.primary {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: #fff;
+  box-shadow: 0 0 14px rgba(255, 42, 133, 0.55);
+}
+
+.stage {
+  position: relative;
+  margin-top: 0.9rem;
+  background: #040409;
+  border: 1px solid rgba(155, 93, 229, 0.45);
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.5rem;
+  background: rgba(5, 5, 10, 0.72);
+  backdrop-filter: blur(2px);
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.overlay h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1.8rem;
+  letter-spacing: 0.18em;
+  color: var(--cyan);
+  text-shadow: 0 0 18px rgba(0, 245, 212, 0.8);
+}
+
+.overlay p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--dim);
+}
